@@ -1,10 +1,10 @@
 {
-    "map_name": "Bellmourne",
+    "map_name": "Blueveil",
     "map_path": "map_files/blueveil",
     "map_file": "blueveil.dmm",
 	"immigrant_origin": "Faience",
-	"monarch_title": "Baron",
-	"monarch_title_f": "Baroness",
+	"monarch_title": "Count",
+	"monarch_title_f": "Countess",
 	"traits": [
 		{"Up": true, "Turf Weather Effects": true},
 		{"Up": true, "Down": true, "Turf Weather Effects": true},
